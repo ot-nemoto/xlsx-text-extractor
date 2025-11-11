@@ -1,0 +1,8 @@
+# ruff config for this project
+line-length = 88
+exclude = [".venv", "venv", "env", "build", "dist"]
+
+[lint]
+select = ["E", "F", "W", "C", "B", "D", "I", "UP"]
+# Allow some warnings to be ignored if desired
+extend-ignore = ["E203"]
